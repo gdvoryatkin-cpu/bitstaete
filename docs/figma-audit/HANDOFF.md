@@ -2,16 +2,15 @@
 
 Start here for the active assignment. See [project context](CONTEXT.md), [audit workflow and plan](WORKFLOW.md), and the [original prompts](PROMPTS.md).
 
-## Current task: Batch 7 — Overlays
+## Current task: Batch 7 — Overlays follow-up
 
-Status: ready for Claude Code. This is part of the DS-AUDIT-01.1 inventory.
+Status: partially accepted. Read the [Batch 7 report](batch-07.md) and [Codex review](batch-07-review.md). Use the review's acceptance criteria for a targeted follow-up.
 
-Work in read-only mode in Figma. Preserve existing color token values in every mode. This task covers audit documentation only.
+1. Resolve the actual main variants for ScreenOverlay child instances `2085:23052` and `2085:23079`. Trace Dashboard Sign-out, Allocation drawer, and Toast examples. Record exact source links or scoped NOT TESTED results.
+2. Verify scrim ownership if it is inspectable, and record a list of remaining library sections. Keep prototype behavior NOT TESTED wherever reactions are unavailable.
+3. Append the new evidence to [batch-07.md](batch-07.md) with a clearly labeled follow-up section. Preserve the earlier findings and identify any superseded inference.
 
-1. Inventory the Dialog and ScreenOverlay families in the Overlays section. Record the variants and properties examined, direct dependencies, and ownership of the backdrop, content, actions, and dismiss controls.
-2. Trace the Dashboard modal, toast, and Allocation drawer examples to their main components. For each confirmed usage, record the example or screen ID, instance ID, main variant ID, and component set ID where applicable. Identify screen masters, hidden slots, and demos separately.
-3. Record what the layer tree establishes and what prototype reactions establish. Mark opening, closing, and transitions as NOT TESTED when reaction data is unavailable.
-4. List remaining library sections and unresolved checks. Carry forward any previously open component-usage question if this pass provides new evidence.
+Work in read-only mode in Figma and preserve existing color-token values in every mode.
 
 ## Handoff workflow
 
