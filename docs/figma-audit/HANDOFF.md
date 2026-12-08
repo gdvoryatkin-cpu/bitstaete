@@ -1,5 +1,7 @@
 # BitStaete Figma audit handoff
 
+Start here for the active assignment. See [project context](CONTEXT.md), [audit workflow and plan](WORKFLOW.md), and the [original prompts](PROMPTS.md).
+
 ## Current task: Batch 7 — Overlays
 
 Status: ready for Claude Code. This is part of the DS-AUDIT-01.1 inventory.
