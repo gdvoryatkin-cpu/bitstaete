@@ -27,3 +27,16 @@ Scope: Overlays section `1768:8498` (Dialog `1172:2111`, ScreenOverlay `2085:231
 Claude listed all four Dialog variants, inspected the Desktop/Neutral composition, and reported the immediate contents of both ScreenOverlay presentations. Other Dialog internals, scrim ownership, hidden-slot source variants, exact demo usage chains, prototype reactions, and the Account, Auth, and QA pages were not verified. Runtime behaviors described in component documentation, including focus trapping, Escape, scrim click, and focus return, are NOT TESTED. A library-wide list of remaining sections was not delivered.
 
 Carry forward the open checks for PanelPositions, PanelChart, PanelHoldings, Spinner, Notice, Drawer Navigation, and ClientSwitcher. TableCell's description says 16 variants while the prior inventory counted 20.
+
+## Follow-up on prototype reactions — 2026-12-09
+
+Source: Claude's reported Figma interaction-overview scans. This pass examined two Dashboard examples. Direct scans of the Dialog and ScreenOverlay component subtrees could not complete because the interaction tool became unavailable.
+
+| Scope | Reported evidence | Status |
+| --- | --- | --- |
+| Sign-out dialog example `2085:24424` | 17 reactions in the scanned subtree. No dialog open, cancel, confirm, or dismiss reaction observed. | No matching reaction found in this scan. Component-level and runtime behavior remain NOT TESTED. |
+| Allocation drawer example `2085:25608` | 31 reactions in the scanned subtree. The drawer is depicted open. No drawer open, dismiss, or scrim reaction observed. | No matching reaction found in this scan. Component-level behavior remains NOT TESTED. |
+| Allocation content in the scanned examples | Segment and row hit areas use `ON_HOVER → CHANGE_TO` to target parent Hover variants. Reported targets include `2658:15284`, `2658:15531`, `2658:15763`, and `2658:15996`. The reported source suffix `2674:16045` targets `2658:15284`; the donut source suffix `2661:13490` targets `2657:10335`. | CONFIRMED for the reported reactions and inspected scope. |
+| TopBar identity | The nested identity layer ending in `2076:12719;1273:3207` carries `ON_CLICK → NAVIGATE_TO 1864:10335`. | CONFIRMED for this trigger. Usage of the standalone ClientSwitcher `962:389` remains NOT TESTED. |
+
+Coverage remains open for component-subtree reactions, other potential triggers, focus and scrim behavior, exact ScreenOverlay child source variants, the Dashboard Toast trace, scrim ownership, and the remaining library-section inventory. Account, Auth, and QA pages were outside this follow-up.
