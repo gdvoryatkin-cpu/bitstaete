@@ -4,7 +4,7 @@ Start here for the active assignment. See [project context](CONTEXT.md), [audit 
 
 ## Current task: Batch 7 — Overlays follow-up
 
-Status: partially accepted. Read the [Batch 7 report](batch-07.md) and [Codex review](batch-07-review.md). Use the review's acceptance criteria for a targeted follow-up.
+Status: partially accepted. The [Batch 7 report](batch-07.md) now includes the 2026-12-09 reaction scans of the Sign-out and Allocation drawer demo subtrees. See the [Codex review](batch-07-review.md). Reuse these scoped observations and focus the next pass on the remaining structure and coverage checks below.
 
 1. Resolve the actual main variants for ScreenOverlay child instances `2085:23052` and `2085:23079`. Trace Dashboard Sign-out, Allocation drawer, and Toast examples. Record exact source links or scoped NOT TESTED results.
 2. Verify scrim ownership if it is inspectable, and record a list of remaining library sections. Keep prototype behavior NOT TESTED wherever reactions are unavailable.
