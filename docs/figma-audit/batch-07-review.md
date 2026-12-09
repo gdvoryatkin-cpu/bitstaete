@@ -30,3 +30,9 @@ Use [the handoff](HANDOFF.md) for the active scope. Work in Figma read-only and 
 Record dialog and drawer open or dismiss as "no reaction found in scanned demo subtree." Keep behavior outside those subtrees NOT TESTED. Focus trapping, Escape, and scrim dismissal cannot be classified as code-only from these scans.
 
 The requested exact source variants for `2085:23052` and `2085:23079`, Dashboard demo instance chains (including Toast), scrim ownership, and remaining library-section coverage still need evidence. This review assessed the reported results without a separate Figma scan.
+
+## Structural follow-up review — 2026-12-09
+
+**Disposition: accepted for the Batch 7 structural inventory.** Direct Figma source lookups confirmed both ScreenOverlay child variants, the three Dashboard demo chains, and the named Transactions and Holdings slots. The two ScreenOverlay roots own the scrim fill. The remaining-section list is included in the [report](batch-07.md).
+
+Keep component-level open and dismiss reactions, focus behavior, and scrim-click behavior NOT TESTED. The earlier demo reaction coverage remains scoped to those examples. Advance the read-only inventory to Authentication.
