@@ -40,3 +40,22 @@ Source: Claude's reported Figma interaction-overview scans. This pass examined t
 | TopBar identity | The nested identity layer ending in `2076:12719;1273:3207` carries `ON_CLICK → NAVIGATE_TO 1864:10335`. | CONFIRMED for this trigger. Usage of the standalone ClientSwitcher `962:389` remains NOT TESTED. |
 
 Coverage remains open for component-subtree reactions, other potential triggers, focus and scrim behavior, exact ScreenOverlay child source variants, the Dashboard Toast trace, scrim ownership, and the remaining library-section inventory. Account, Auth, and QA pages were outside this follow-up.
+
+## Direct structural verification — 2026-12-09
+
+The Figma Plugin API returned the following exact instance-to-source links. These supersede the earlier geometry and name inferences.
+
+| Instance or context | Source variant | Component set |
+| --- | --- | --- |
+| ScreenOverlay child `2085:23052` and nested Sign-out dialog `I2085:24424;2085:24342;2085:23052` | Dialog Desktop/Destructive `1172:2032` | `1172:2111` |
+| ScreenOverlay child `2085:23079` and nested Allocation drawer `I2085:25608;2085:24342;2085:23079` | Drawer Allocation `1909:9557` | `1909:9573` |
+| Sign-out demo overlay `I2085:24424;2085:24342` | ScreenOverlay Dialog `2085:23051` | `2085:23139` |
+| Allocation drawer demo overlay `I2085:25608;2085:24342` | ScreenOverlay Drawer `2085:23078` | `2085:23139` |
+| Success toast demo `2085:25031`, visible toast `I2085:25031;2085:24306` | Toast Desktop/Success `1169:1980` | `1169:2064` |
+| Overlay slots `2378:655` (Transactions master), `2336:2368` (Holdings master), and `2619:49438` (Transactions working frame) | ScreenOverlay Dialog `2085:23051` | `2085:23139` |
+
+All three Dashboard demos are instances of the standalone Dashboard web master `1523:4355`. Both ScreenOverlay presentation variants own the scrim as a solid fill on the root component, with 60% paint opacity and binding `VariableID:799:12`. The Dialog and Drawer surfaces are child instances. This check concerns structure and does not establish scrim-click or dismissal behavior.
+
+### Remaining library coverage
+
+The Components page section list was verified through the second level. Product Authentication `1278:3206`, Flow kit `1758:8073`, and Account panels · Wireframe `2602:10170` have no systematic coverage in the recorded batches. Chart anatomy `1758:8072` and Allocation `1768:8441` have partial dependency evidence. Elements, Lists & filtering, Tables & pagination, Structure & metrics, Portfolio panels, Navigation, and Feedback & loading have partial inventory or usage coverage. Reviews & contracts and Keyboard references were identified as separate reference sections. Prototype checks that were outside the earlier demo scans remain NOT TESTED.
