@@ -22,3 +22,11 @@
 3. Record scrim ownership if inspectable and list remaining library sections, with coverage limits where the page or section cannot be inspected. Preserve NOT TESTED for unavailable prototype reactions.
 
 Use [the handoff](HANDOFF.md) for the active scope. Work in Figma read-only and preserve color-token values in every mode.
+
+## Follow-up review — 2026-12-09
+
+**Disposition remains PARTIALLY ACCEPTED.** Accept the reported allocation hover reactions and the TopBar identity navigation for the inspected examples. These data resolve part of the prototype wiring question. They do not establish that the standalone ClientSwitcher is unused or that all uses of Allocation share these reactions.
+
+Record dialog and drawer open or dismiss as "no reaction found in scanned demo subtree." Keep behavior outside those subtrees NOT TESTED. Focus trapping, Escape, and scrim dismissal cannot be classified as code-only from these scans.
+
+The requested exact source variants for `2085:23052` and `2085:23079`, Dashboard demo instance chains (including Toast), scrim ownership, and remaining library-section coverage still need evidence. This review assessed the reported results without a separate Figma scan.
